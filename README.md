@@ -9,7 +9,7 @@
 🚀 **Latest Releases**
 
 <!-- recent_releases starts -->
-• [ONTBibleApp v1.0.7](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.7) - 2026-12-01<br>• [ONTBibleApp v1.0.6](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.6) - 2026-09-11<br>• [ONTBibleApp v1.0.5](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.5) - 2026-09-07<br>• [ONTBibleWebapp v0.2.0](https://github.com/ONTBible/ONTBibleWebapp/releases/tag/v0.2.0) - 2026-08-31<br>• [cocker v1.2.0.2](https://github.com/gloiiire/cocker/releases/tag/v1.2.0.2) - 2026-08-11<br>• [cocker v1.2.0.1](https://github.com/gloiiire/cocker/releases/tag/v1.2.0.1) - 2026-08-10
+• [ONTBibleApp v1.0.9](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.9) - 2026-12-04<br>• [ONTBibleApp v1.0.8](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.8) - 2026-12-03<br>• [ONTBibleApp v1.0.7](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.7) - 2026-12-01<br>• [ONTBibleWebapp v0.2.0](https://github.com/ONTBible/ONTBibleWebapp/releases/tag/v0.2.0) - 2026-08-31<br>• [cocker v1.2.0.2](https://github.com/gloiiire/cocker/releases/tag/v1.2.0.2) - 2026-08-11<br>• [cocker v1.2.0.1](https://github.com/gloiiire/cocker/releases/tag/v1.2.0.1) - 2026-08-10
 <!-- recent_releases ends -->
 
 </td>
@@ -18,7 +18,7 @@
 🛠️ **Recently Updated**
 
 <!-- recent_projects starts -->
-• [pinkha](https://github.com/pinkha-app/pinkha) - 2026-12-02<br>• [ONTBibleTranslation](https://github.com/ONTBible/ONTBibleTranslation) - 2026-12-02<br>• [ONTBibleApp](https://github.com/ONTBible/ONTBibleApp) - 2026-12-01<br>• [ONTBibleWebapp](https://github.com/ONTBible/ONTBibleWebapp) - 2026-12-01<br>• [homebrew-ont](https://github.com/ONTBible/homebrew-ont) - 2026-09-07<br>• [cocker](https://github.com/gloiiire/cocker) - 2026-09-01
+• [ONTBibleApp](https://github.com/ONTBible/ONTBibleApp) - 2026-12-04<br>• [ONTBibleTranslation](https://github.com/ONTBible/ONTBibleTranslation) - 2026-12-04<br>• [ONTBibleWebapp](https://github.com/ONTBible/ONTBibleWebapp) - 2026-12-03<br>• [pinkha](https://github.com/pinkha-app/pinkha) - 2026-12-03<br>• [homebrew-ont](https://github.com/ONTBible/homebrew-ont) - 2026-09-07<br>• [cocker](https://github.com/gloiiire/cocker) - 2026-09-01
 <!-- recent_projects ends -->
 
 </td>

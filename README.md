@@ -9,7 +9,7 @@
 🚀 **Latest Releases**
 
 <!-- recent_releases starts -->
-• [ONTBibleApp v1.0.10](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.10) - 2026-12-10<br>• [pommier v1.0.4](https://github.com/gloiiire/pommier/releases/tag/v1.0.4) - 2026-12-10<br>• [pommier v1.0.3](https://github.com/gloiiire/pommier/releases/tag/v1.0.3) - 2026-12-10<br>• [pommier v1.0.2](https://github.com/gloiiire/pommier/releases/tag/v1.0.2) - 2026-12-10<br>• [ONTBibleApp v1.0.9](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.9) - 2026-12-04<br>• [ONTBibleApp v1.0.8](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.8) - 2026-12-03
+• [pommier v1.0.5](https://github.com/gloiiire/pommier/releases/tag/v1.0.5) - 2026-12-11<br>• [ONTBibleApp v1.0.10](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.10) - 2026-12-10<br>• [pommier v1.0.4](https://github.com/gloiiire/pommier/releases/tag/v1.0.4) - 2026-12-10<br>• [pommier v1.0.3](https://github.com/gloiiire/pommier/releases/tag/v1.0.3) - 2026-12-10<br>• [ONTBibleApp v1.0.9](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.9) - 2026-12-04<br>• [ONTBibleApp v1.0.8](https://github.com/ONTBible/ONTBibleApp/releases/tag/v1.0.8) - 2026-12-03
 <!-- recent_releases ends -->
 
 </td>
@@ -18,7 +18,7 @@
 🛠️ **Recently Updated**
 
 <!-- recent_projects starts -->
-• [ONTBibleApp](https://github.com/ONTBible/ONTBibleApp) - 2026-12-11<br>• [ONTBibleWebapp](https://github.com/ONTBible/ONTBibleWebapp) - 2026-12-11<br>• [ONTBibleTranslation](https://github.com/ONTBible/ONTBibleTranslation) - 2026-12-11<br>• [.github](https://github.com/pinkha-app/.github) - 2026-12-10<br>• [pinkha](https://github.com/pinkha-app/pinkha) - 2026-12-10<br>• [pommier](https://github.com/gloiiire/pommier) - 2026-12-10
+• [ONTBibleApp](https://github.com/ONTBible/ONTBibleApp) - 2026-12-11<br>• [pommier](https://github.com/gloiiire/pommier) - 2026-12-11<br>• [pinkha](https://github.com/pinkha-app/pinkha) - 2026-12-11<br>• [homebrew-pommier](https://github.com/gloiiire/homebrew-pommier) - 2026-12-11<br>• [ONTBibleWebapp](https://github.com/ONTBible/ONTBibleWebapp) - 2026-12-11<br>• [ONTBibleTranslation](https://github.com/ONTBible/ONTBibleTranslation) - 2026-12-11
 <!-- recent_projects ends -->
 
 </td>

@@ -18,7 +18,7 @@
 🛠️ **Recently Updated**
 
 <!-- recent_projects starts -->
-• [ONTBibleApp](https://github.com/ONTBible/ONTBibleApp) - 2026-12-11<br>• [pommier](https://github.com/gloiiire/pommier) - 2026-12-11<br>• [pinkha](https://github.com/pinkha-app/pinkha) - 2026-12-11<br>• [homebrew-pommier](https://github.com/gloiiire/homebrew-pommier) - 2026-12-11<br>• [ONTBibleWebapp](https://github.com/ONTBible/ONTBibleWebapp) - 2026-12-11<br>• [ONTBibleTranslation](https://github.com/ONTBible/ONTBibleTranslation) - 2026-12-11
+• [ONTBibleWebapp](https://github.com/ONTBible/ONTBibleWebapp) - 2026-12-16<br>• [ONTBibleTranslation](https://github.com/ONTBible/ONTBibleTranslation) - 2026-12-16<br>• [pinkha](https://github.com/pinkha-app/pinkha) - 2026-12-16<br>• [ONTBibleApp](https://github.com/ONTBible/ONTBibleApp) - 2026-12-16<br>• [pommier](https://github.com/gloiiire/pommier) - 2026-12-16<br>• [homebrew-pommier](https://github.com/gloiiire/homebrew-pommier) - 2026-12-11
 <!-- recent_projects ends -->
 
 </td>
